@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intake | Andrew Marth Real Estate</title>
+    <style>
+        /* --- General Reset & Styling --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #4f2d2c; 
+            background-color: #e9e2d8; 
+            overflow-x: hidden; 
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            /* Centers the intro text specifically on mobile screens */
+            .about-text {
+                text-align: center;
+            }
+        }
+
+        /* --- Page Layout --- */
+        .page-content {
+            padding-top: 40px; 
+            min-height: 80vh; 
+        }
+
+        /* --- Top Logo --- */
+        .top-logo-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .top-logo-container img {
+            max-width: 300px;
+            height: auto;
+        }
+
+        /* --- Top Intro Section --- */
+        .about-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap; 
+        }
+        .about-image {
+            flex: 1 1 300px;
+            text-align: center;
+        }
+        .about-image img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 50%; 
+            border: 8px solid #4e513e; 
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+        .about-text {
+            flex: 2 1 400px;
+        }
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: #4f2d2c; 
+            margin-bottom: 20px;
+        }
+        .about-text p {
+            color: #4f2d2c; 
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        /* --- Zapier Form Container (FRAMED & SCALED) --- */
+        .form-container {
+            max-width: 900px; 
+            margin: 40px auto 80px auto; 
+            padding: 0; 
+            display: flex;
+            justify-content: center;
+            width: 100%; 
+            
+            /* Text-colored Top and Bottom Borders */
+            border-top: 4px solid #4f2d2c;
+            border-bottom: 4px solid #4f2d2c;
+            
+            /* Tiling Background Image */
+            background-image: url('https://andrewmarth.com/images/tiling_background_alt.png');
+            background-size: 100% auto; 
+            background-repeat: repeat-y; 
+            background-position: top center;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #4e513e; 
+            color: #e9e2d8; 
+            margin-top: 40px;
+        }
+        .footer-contact {
+            margin-bottom: 20px;
+        }
+        .footer-contact p {
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            color: #e9e2d8;
+        }
+        .footer-contact a {
+            color: #c09050; 
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .footer-contact a:hover {
+            text-decoration: underline;
+        }
+        .footer-disclosure {
+            max-width: 900px;
+            margin: 0 auto 0 auto; 
+            font-size: 0.8rem;
+            color: #e9e2d8; 
+            opacity: 0.75;
+            line-height: 1.5;
+            text-align: justify;
+            text-align-last: center; 
+        }
+    </style>
+</head>
+<body>
+
+    <main class="page-content">
+        <div class="top-logo-container">
+            <img src="https://andrewmarth.com/images/presidio_estates_logo.png" alt="Presidio Estates Logo">
+        </div>
+
+        <section class="about-section">
+            <div class="about-image">
+                <img src="https://andrewmarth.com/images/atlas_logo.png" alt="Atlas Logo">
+            </div>
+            <div class="about-text">
+                <h2>Atlas System Quickbooks Data Upload</h2>
+                <p>Upload the Atlas reports from Quickbooks. This is for Presidio Estates</p>
+            </div>
+        </section>
+
+        <section class="form-container">
+            <script type='module' src='https://interfaces.zapier.com/assets/web-components/zapier-interfaces/zapier-interfaces.esm.js'></script>
+            <zapier-interfaces-page-embed 
+                page-id='cmp732he7001q11r1bo1mle69' 
+                test-id='cmp732he7001q11r1bo1mle69-zapier-interfaces-page-embed-iframe' 
+                no-background='true'  
+                style='max-width: 900px; width: 100%; height: 1200px; overflow: hidden; border: none;'>
+            </zapier-interfaces-page-embed>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <p><strong>Cell:</strong> 480.652.1330 | <strong>Email:</strong> <a href="mailto:andrew@andrewmarth.com">andrew@andrewmarth.com</a></p>
+            <p><strong>AZ License:</strong> SA711359000</p>
+        </div>
+        
+        <div class="footer-disclosure">
+            <p>Andrew Marth is an agent affiliated with Compass, a licensed real estate broker and abides by Equal Housing Opportunity laws. All material presented herein is intended for informational purposes only. Information is compiled from sources deemed reliable but is subject to errors, omissions, changes in price, condition, sale, or withdrawal without notice. This is not intended to solicit property already listed. Photos may be virtually staged or digitally enhanced and may not reflect actual property conditions.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
